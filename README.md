@@ -92,7 +92,7 @@ VPN Access: The app queries the VPN LDAP to determine which VPNs the user can co
 
 Connection Handling: All VPN actions are routed through the VPN Connection Aggregator.
 
-📸 Screenshots :
+📸 Screenshots [sensitive data has been censored] :
 
 ![1](https://github.com/user-attachments/assets/984a2d7d-2b7a-487d-aa6a-2b4b5627e970)
 
